@@ -1,0 +1,2 @@
+[nat.components]
+retail_sales_agent_nb5 = retail_sales_agent_nb5.register
